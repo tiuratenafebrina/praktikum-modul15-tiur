@@ -18,6 +18,8 @@ Route::middleware('guest')->group(function () {
 Route::middleware('auth')->group(function () {
     Route::get('home', [HomeController::class, 'index'])->name('home');
 
+    Route::get('chart-data', [HomeController::class, 'chartData'])->name('home.chartData');
+
     Route::get('profile', ProfileController::class)->name('profile');
 
     Route::get('getEmployees', [EmployeeController::class, 'getData'])->name('employees.getData');
